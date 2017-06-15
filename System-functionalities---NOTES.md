@@ -1,0 +1,17 @@
+Utilizatori:
+ - pacienti
+ - entitati din domeniul de sanatate. Ex medlife, regina maria, etc 
+ - medici si personal medical
+
+Notificari:
+ - notificari legate de validarea pacientilor
+
+Record version - version record
+EX: trecerea de ladiabet tip 1 in diabet tip 2 -  pe update se poate crea un record cu o versiune noua.
+
+We need a functionality for mapping between record types:
+not all records have the same structure. we need a simple and easy to use functionality that can map a register structure type to another
+
+Principii:
+ - usor de folosit. se adreseaza unui spectur larg de utilizatori, inclusiv persoane fara cunostinte IT.
+ 
